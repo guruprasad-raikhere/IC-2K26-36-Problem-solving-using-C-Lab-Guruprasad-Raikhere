@@ -1,3 +1,3 @@
 # C Programming Assignment 2
 
-Solutions to all 20 questions.
+Solutions to questions from 21-40.
